@@ -1,6 +1,6 @@
 Below we have an example of some code in order to create a simple gui. 
 
-`--Gui Example
+```--Gui Example
 
 local gui = dofile("lib/os/gui.lua")
 
@@ -28,7 +28,7 @@ while true do --Start main loop.
 	elseif event[1] == "mouse_click" then
 		screen:checkSet(event)
 	end
-end`
+end```
 
 Here is the result. 
 
