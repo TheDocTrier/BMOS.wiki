@@ -60,7 +60,7 @@ Note: It leaves all the functions inside the set and the set is still in working
 
 ----
 
-[[screen:checkSet(event, wait)|gui.mCheckSet]]
+[[screen:checkSet(event, [wait])|gui.mCheckSet]]
 
 Checks the gui set *screen* for a gui object that has a location associated with *event*, which is supposed to be a click event. *event* must be the unmodified event packed into a table. If it succeeds, it sets the object's clicked value to true and returns true with the object's id. 
 
