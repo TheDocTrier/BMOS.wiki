@@ -1,5 +1,7 @@
 The GUI library is a bunch of functions that have been put together for the simple purpose of making it easier on ComputerCraft programmers to create nice looking CC interfaces. If you need an example of any of the functions in action just click on them to be directed to their specific wiki page. 
 
+[[Examples|GUI Example]]
+
 ----
 
 *screen* = [[gui.createSet([monitor])|gui.createSet]] 
