@@ -2,7 +2,7 @@ The GUI library is a bunch of functions that have been put together for the simp
 
 ----
 
-*screen* = [[gui.createSet(monitor)|gui.createSet]] 
+*screen* = [[gui.createSet(\[monitor\])|gui.createSet]] 
 
 Returns a table containing all the necessary functions to create an interface. The interface will write to the monitor specified in the variable *monitor*, which must be the already wrapped to a supported peripheral object. 
 
