@@ -26,7 +26,7 @@ Removes the object in the table *screen* that has the id *idbutton*.
 
 ----
 
-[[screen:set(idbutton, bg, fg, cc)|gui.mSet]]
+[[screen:set(idbutton, [bg], [fg], [cc])|gui.mSet]]
 
 Changes the default settings associated with screen:add. The background color of the button is set to *bg*. The text color is set to *fg*. Although it sounds like "ComputerCraft" *cc* here sets the color the button should become when clicked. 
 
