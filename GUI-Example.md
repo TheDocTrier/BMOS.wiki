@@ -1,34 +1,34 @@
 Below we have an example of some code in order to create a simple gui. 
 
-`--Gui Example
+`--Gui Example`
 
-local gui = dofile("lib/os/gui.lua")
+`local gui = dofile("lib/os/gui.lua")`
 
-local screen = gui.createSet()
-local a = screen:add(2, 2, 4, 3) --Intiating new objects. 
-local b = screen:add(8, 2, 4, 3)
-local c = screen:add(14, 2, 4, 3)
+`local screen = gui.createSet()`
+`local a = screen:add(2, 2, 4, 3) --Intiating new objects. `
+`local b = screen:add(8, 2, 4, 3)`
+`local c = screen:add(14, 2, 4, 3)`
 
-screen:setText(a, "Aa", 2, 2) --Adding text to them. 
-screen:setText(b, "Bb", 2, 2)
-screen:setText(c, "Cc", 2, 2)
+`screen:setText(a, "Aa", 2, 2) --Adding text to them. `
+`screen:setText(b, "Bb", 2, 2)`
+`screen:setText(c, "Cc", 2, 2)`
 
-screen:set(a, nil, nil, colors.red) --CHanging their colors. 
-screen:set(b, nil, nil, colors.blue)
-screen:set(c, nil, nil, colors.yellow)
+`screen:set(a, nil, nil, colors.red) --CHanging their colors. `
+`screen:set(b, nil, nil, colors.blue)`
+`screen:set(c, nil, nil, colors.yellow)`
 
-while true do --Start main loop. 
-	screen:draw()
-	local event = {os.pullEvent()}
-	if event[1] == "timer" then
-		screen:checkTime(event)
-	elseif event[1] == "char" then
-		term.setCursorPos(1, 5)
-		break
-	elseif event[1] == "mouse_click" then
-		screen:checkSet(event)
-	end
-end`
+`while true do --Start main loop. `
+	`screen:draw()`
+	`local event = {os.pullEvent()}`
+	`if event[1] == "timer" then`
+		`screen:checkTime(event)`
+	`elseif event[1] == "char" then`
+		`term.setCursorPos(1, 5)`
+		`break`
+	`elseif event[1] == "mouse_click" then`
+		`screen:checkSet(event)`
+	`end`
+`end`
 
 Here is the result. 
 
