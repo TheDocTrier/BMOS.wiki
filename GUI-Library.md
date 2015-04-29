@@ -14,7 +14,7 @@ Renders out the interface information stored in *screen* to the monitor specifie
 
 ----
 
-idButton = [[screen:add(w, y, length, height)|gui.mAdd]]
+idButton = [[screen:add(x, y, length, height)|gui.mAdd]]
 
 Adds a new gui object to the table *screen*. The object will be positioned at the coordinates (*x*, *y*), with (1, 1) being the top most part of the screen. The object will span *length* in the x direction (relative to the objects coordinates, and *height* in the y direction (Downwards). It also returns an id associated with the button just created. 
 
